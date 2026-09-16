@@ -2,10 +2,18 @@
     <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=4000&pause=1000&color=89b4fa&center=true&vCenter=true&width=800&height=60&lines=Hi%2C+I'm+Varad+Hajare;Applied+ML+and+full-stack+AI+systems;From+raw+data+to+deployed+products" alt="Typing SVG" /></a>
     <img width="600" src="./terminal_v2.svg" alt="Animated Terminal" />
     <br>
-    <a href="mailto:work.varadhajare@gmail.com"><img src="https://img.shields.io/badge/-Email-f38ba8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-    <a href="https://www.linkedin.com/in/varad-hajare-420b2b321"><img src="https://img.shields.io/badge/-LinkedIn-89b4fa?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-    <a href="https://www.kaggle.com/varadhajare"><img src="https://img.shields.io/badge/-Kaggle-cba6f7?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
-    <a href="https://www.hackerrank.com/profile/varadhajare02"><img src="https://img.shields.io/badge/-HackerRank-a6e3a1?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
+    <a href="mailto:work.varadhajare@gmail.com">
+        <img src="https://img.shields.io/badge/-Email-f38ba8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    </a>
+    <a href="https://www.linkedin.com/in/varad-hajare-420b2b321">
+        <img src="https://img.shields.io/badge/-LinkedIn-89b4fa?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    </a>
+    <a href="https://leetcode.com/u/VaradHajare/">
+        <img src="https://img.shields.io/badge/-LeetCode-cba6f7?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/>
+    </a>
+    <a href="https://www.hackerrank.com/profile/varadhajare02">
+        <img src="https://img.shields.io/badge/-HackerRank-a6e3a1?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/>
+    </a>
 </div>
 
 ## About Me
