@@ -146,7 +146,7 @@ I design and ship machine learning and full-stack AI software end to end—combi
 <br>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaradHajare&theme=tokyonight&bg_color=0D1117&border_color=30363D&border_radius=8&area=true" width="100%" alt="GitHub Activity Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaradHajare&theme=tokyonight&bg_color=0D1117&hide_border=true&area=true&radius=8" width="100%" alt="GitHub Activity Graph"/>
 </div>
 
 ---
