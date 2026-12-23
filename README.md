@@ -148,16 +148,3 @@ I design and ship machine learning and full-stack AI software end to end—combi
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=VaradHajare&theme=tokyonight&bg_color=0D1117&hide_border=true&area=true&radius=8" width="100%" alt="GitHub Activity Graph"/>
 </div>
-
----
-
-<div align="center">
-  <p>Open to internships, collaborations, and open-source work in applied ML and full-stack AI.</p>
-  <p>
-    <a href="mailto:work.varadhajare@gmail.com"><b>work.varadhajare@gmail.com</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/varad-hajare-420b2b321"><b>LinkedIn</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/VaradHajare"><b>GitHub</b></a>
-  </p>
-</div>
